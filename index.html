@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Arjit Gaurav (M.B.B.S., DPM) | Psychiatrist & De-Addiction Specialist in Jhansi</title>
+  <meta name="description" content="Compassionate, evidence-based mental health, de-addiction, neuropsychiatry, and sexual health care by Dr. Arjit Gaurav, M.B.B.S., DPM (Psychiatry) in Jhansi, Uttar Pradesh." />
+
+  <!-- Google Fonts: Inter, Plus Jakarta Sans & Playfair Display for subtle serif accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slateTeal: {
+              DEFAULT: '#0F4C5C',
+              dark: '#0A3642',
+              light: '#16667A',
+            },
+            sage: {
+              soft: '#E6F4F1',
+              mint: '#2A9D8F',
+              dark: '#1F7A6F',
+            },
+            warmBg: '#F8FAFB',
+            charcoal: '#1F2937',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(15, 76, 92, 0.08)',
+            card: '0 4px 20px -2px rgba(15, 76, 92, 0.06)',
+            hover: '0 14px 34px -8px rgba(15, 76, 92, 0.14)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle scroll-reveal animation classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Accordion Transition */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+    .accordion-item.open .accordion-content {
+      max-height: 300px;
+    }
+    .accordion-item.open .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Soft hero background pattern */
+    .hero-pattern {
+      background-color: #F8FAFB;
+      background-image:
+        radial-gradient(at 88% 12%, rgba(42, 157, 143, 0.10) 0px, transparent 48%),
+        radial-gradient(at 10% 85%, rgba(15, 76, 92, 0.08) 0px, transparent 45%);
+    }
+
+    /* Active filter tab styling */
+    .service-tab.active {
+      background-color: #0F4C5C;
+      color: #ffffff;
+      box-shadow: 0 6px 16px -4px rgba(15, 76, 92, 0.35);
+    }
+
+    /* Modal animation */
+    @keyframes modalPop {
+      from {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .modal-pop {
+      animation: modalPop 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-warmBg text-charcoal font-sans antialiased selection:bg-sage-soft selection:text-slateTeal">
+
+  <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/70 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo / Name -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-slateTeal text-white flex items-center justify-center shadow-sm group-hover:bg-sage-mint transition-colors">
+            <i class="fa-solid fa-brain text-lg"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-serif font-bold text-lg sm:text-xl text-slateTeal tracking-tight">Dr. Arjit Gaurav</div>
+            <div class="text-[11px] sm:text-xs font-medium text-slate-500 tracking-wide">M.B.B.S., DPM (Psychiatry)</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#home" class="hover:text-slateTeal transition-colors">Home</a>
+          <a href="#about" class="hover:text-slateTeal transition-colors">About</a>
+          <a href="#services" class="hover:text-slateTeal transition-colors">Services</a>
+          <a href="#reviews" class="hover:text-slateTeal transition-colors">Patient Reviews</a>
+          <a href="#faq" class="hover:text-slateTeal transition-colors">FAQ</a>
+          <a href="#contact" class="hover:text-slateTeal transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-slateTeal hover:bg-slateTeal-light text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+            <i class="fa-regular fa-calendar-check"></i>
+            <span>Book Appointment</span>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slateTeal hover:bg-sage-soft transition-colors">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-100 shadow-lg">
+      <div class="px-4 py-4 space-y-2">
+        <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">Home</a>
+        <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">About</a>
+        <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">Services</a>
+        <a href="#reviews" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">Patient Reviews</a>
+        <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">FAQ</a>
+        <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sage-soft hover:text-slateTeal">Contact</a>
+        <div class="pt-2">
+          <a href="#contact" class="mobile-link flex items-center justify-center gap-2 w-full bg-slateTeal text-white font-semibold py-3 rounded-xl shadow-sm">
+            <i class="fa-regular fa-calendar-check"></i> Book Appointment
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="home" class="hero-pattern relative overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 reveal active">
+          <!-- Subtle Tag -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage-soft border border-sage-mint/25 text-slateTeal text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-sage-mint animate-pulse"></span>
+            Trusted Mental Health Clinic in Jhansi, UP
+          </div>
+
+          <!-- Headline -->
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-slateTeal leading-tight tracking-tight">
+            Compassionate, Evidence-Based Mental Health &amp; De-Addiction Care
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            <span class="font-serif font-semibold text-charcoal">Dr. Arjit Gaurav (M.B.B.S., DPM)</span> — Trusted Psychiatrist, Neuropsychiatrist, De-Addiction Specialist &amp; Sexologist in Jhansi, UP.
+          </p>
+
+          <!-- Key Trust Badges -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2.5 pt-1 text-xs sm:text-sm font-medium text-slate-700">
+            <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl shadow-card border border-slate-100">
+              <i class="fa-solid fa-star text-amber-500"></i> 4.8★ Patient Rating
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl shadow-card border border-slate-100">
+              <i class="fa-solid fa-language text-sage-mint"></i> English &amp; Hindi
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl shadow-card border border-slate-100">
+              <i class="fa-solid fa-shield-halved text-sage-mint"></i> Confidential Consultations
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl shadow-card border border-slate-100">
+              <i class="fa-regular fa-clock text-sage-mint"></i> Mon–Sat: 10 AM – 6 PM
+            </span>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-3">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2.5 bg-slateTeal hover:bg-slateTeal-light text-white font-semibold px-7 py-3.5 rounded-xl shadow-soft hover:shadow-hover transition-all">
+              <i class="fa-regular fa-calendar-check"></i>
+              Book a Consultation
+            </a>
+            <a href="tel:+917839234562" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-sage-soft text-slateTeal border border-slateTeal/20 font-semibold px-7 py-3.5 rounded-xl shadow-card transition-all">
+              <i class="fa-solid fa-phone text-sage-mint"></i>
+              Call +91 78392 34562
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Card: Clinic Quick Info -->
+        <div class="lg:col-span-5 reveal active">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-soft border border-slate-100 relative overflow-hidden">
+            <!-- Top Accent Bar -->
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-slateTeal via-sage-mint to-slateTeal-light"></div>
+
+            <!-- Doctor Mini Header -->
+            <div class="flex items-center gap-4 pb-6 border-b border-slate-100">
+              <div class="w-16 h-16 rounded-2xl bg-sage-soft text-slateTeal overflow-hidden shrink-0 border-2 border-sage-mint/25 shadow-sm">
+                <img src="image.jpeg" alt="Dr. Arjit Gaurav, M.B.B.S., DPM - Consultant Psychiatrist" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/160x160/E6F4F1/0F4C5C?text=AG';" />
+              </div>
+              <div>
+                <h2 class="font-serif font-bold text-xl text-slateTeal">Dr. Arjit Gaurav</h2>
+                <p class="text-xs font-semibold text-sage-dark uppercase tracking-wider mt-0.5">M.B.B.S., DPM (Psychiatry)</p>
+                <p class="text-xs text-slate-500 mt-0.5">Psychiatrist • De-Addiction • Sexologist</p>
+              </div>
+            </div>
+
+            <!-- Quick Info List -->
+            <div class="space-y-4 py-6">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Clinic Location</p>
+                  <p class="text-sm font-medium text-charcoal mt-0.5">PP Tower, Medical College Road, Jhansi, UP</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-indian-rupee-sign"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Consultation Fee</p>
+                  <p class="text-sm font-semibold text-charcoal mt-0.5">₹400 <span class="font-normal text-slate-500">(In-person consultation)</span></p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                  <i class="fa-regular fa-clock"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Clinic Timings</p>
+                  <p class="text-sm font-medium text-charcoal mt-0.5">Mon–Sat: 10:00 AM – 6:00 PM</p>
+                  <p class="text-xs text-rose-500 font-medium">Sunday: Closed</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-comments"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Languages Spoken</p>
+                  <p class="text-sm font-medium text-charcoal mt-0.5">English &amp; Hindi</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp Quick Link -->
+            <a href="https://wa.me/917839234562" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-sage-soft hover:bg-sage-mint text-slateTeal hover:text-white font-semibold text-sm py-3 rounded-xl transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              Message Clinic on WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. ABOUT THE DOCTOR SECTION ==================== -->
+  <section id="about" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Left Framed Portrait Card -->
+        <div class="lg:col-span-4 reveal">
+          <div class="relative rounded-3xl overflow-hidden shadow-soft border border-slate-100 bg-sage-soft aspect-[4/5] max-w-sm mx-auto lg:max-w-none group">
+            <img src="image.jpeg" alt="Dr. Arjit Gaurav, M.B.B.S., DPM - Consultant Psychiatrist" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]" onerror="this.onerror=null; this.src='https://placehold.co/480x600/E6F4F1/0F4C5C?text=Dr.+Arjit+Gaurav';" />
+            <!-- Subtle bottom gradient for badge legibility -->
+            <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slateTeal-dark/80 via-slateTeal-dark/30 to-transparent pointer-events-none"></div>
+            <!-- Credentials Caption Badge -->
+            <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md rounded-2xl px-4 py-3 shadow-card border border-white/60">
+              <p class="font-serif font-bold text-sm sm:text-base text-slateTeal leading-tight">Dr. Arjit Gaurav | M.B.B.S., DPM</p>
+              <p class="text-[11px] sm:text-xs font-medium text-sage-dark mt-0.5">Consultant Psychiatrist &amp; De-Addiction Specialist</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Bio -->
+        <div class="lg:col-span-4 space-y-5 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-sage-mint">About the Doctor</p>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-slateTeal leading-tight">
+            Patient-First Psychiatric Care Built on Empathy &amp; Trust
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            <strong class="text-charcoal font-semibold">Dr. Arjit Gaurav (M.B.B.S., DPM)</strong> is a dedicated Psychiatrist, Neuropsychiatrist, De-Addiction Specialist, and Sexologist practicing in Jhansi, Uttar Pradesh. With over a decade of clinical experience, he is known among patients and families for his calm demeanor, attentive listening, and non-judgmental approach.
+          </p>
+          <p class="text-slate-600 leading-relaxed">
+            Believing that mental health is just as vital as physical well-being, Dr. Gaurav focuses on <span class="text-slateTeal font-medium">early diagnosis, clear patient education, and personalized treatment plans</span>. Every consultation is tailored to the individual—combining evidence-based medical care, safe non-addictive therapies, and compassionate counselling to support lasting recovery and peace of mind.
+          </p>
+        </div>
+
+        <!-- Right Education & Credentials Cards -->
+        <div class="lg:col-span-4 space-y-4 reveal">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-3">Education &amp; Credentials</h3>
+
+          <!-- Credential 1 -->
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-warmBg border border-slate-100 hover:border-sage-mint/40 transition-colors shadow-card">
+            <div class="w-12 h-12 rounded-xl bg-slateTeal text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-graduation-cap text-lg"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-charcoal">M.B.B.S.</h4>
+              <p class="text-sm text-slate-600 mt-0.5">University of Allahabad</p>
+            </div>
+          </div>
+
+          <!-- Credential 2 -->
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-warmBg border border-slate-100 hover:border-sage-mint/40 transition-colors shadow-card">
+            <div class="w-12 h-12 rounded-xl bg-sage-mint text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-award text-lg"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-charcoal">D.P.M. (Psychiatry)</h4>
+              <p class="text-sm text-slate-600 mt-0.5">Manipal Academy of Higher Education, Manipal (2013)</p>
+            </div>
+          </div>
+
+          <!-- Credential 3 -->
+          <div class="flex items-start gap-4 p-5 rounded-2xl bg-warmBg border border-slate-100 hover:border-sage-mint/40 transition-colors shadow-card">
+            <div class="w-12 h-12 rounded-xl bg-slateTeal-light text-white flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-id-card-clip text-lg"></i>
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-charcoal">Registered Medical Practitioner</h4>
+              <p class="text-sm text-slate-600 mt-0.5">Uttar Pradesh Medical Council</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Stats Bar -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 reveal">
+        <div class="bg-sage-soft/70 border border-sage-mint/20 rounded-2xl p-6 text-center">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-slateTeal">10+ Years</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-600 mt-1">In Psychiatry</div>
+        </div>
+        <div class="bg-sage-soft/70 border border-sage-mint/20 rounded-2xl p-6 text-center">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-slateTeal">4.8 / 5</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-600 mt-1">Patient Rating</div>
+        </div>
+        <div class="bg-sage-soft/70 border border-sage-mint/20 rounded-2xl p-6 text-center">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-slateTeal">100%</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-600 mt-1">Safe &amp; Confidential Care</div>
+        </div>
+        <div class="bg-sage-soft/70 border border-sage-mint/20 rounded-2xl p-6 text-center">
+          <div class="font-display font-bold text-2xl sm:text-3xl text-slateTeal">Bilingual</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-600 mt-1">English &amp; Hindi</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. SPECIALIZED SERVICES SECTION ==================== -->
+  <section id="services" class="py-16 sm:py-24 bg-warmBg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-sage-mint">Areas of Expertise</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-slateTeal">Specialized Services</h2>
+        <p class="text-slate-600 text-sm sm:text-base">
+          Comprehensive diagnosis, evidence-based medication management, and compassionate counselling tailored to your individual needs.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mt-9 reveal" role="tablist" aria-label="Service Categories">
+        <button class="service-tab active px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slateTeal transition-all" data-filter="all">
+          All Services
+        </button>
+        <button class="service-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slateTeal transition-all" data-filter="mental-health">
+          Mental Health
+        </button>
+        <button class="service-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slateTeal transition-all" data-filter="de-addiction">
+          De-Addiction
+        </button>
+        <button class="service-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slateTeal transition-all" data-filter="sexual-health">
+          Sexual Health
+        </button>
+      </div>
+
+      <!-- Services Grid -->
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+
+        <!-- 1. Depression -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-cloud-sun text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Depression &amp; Mood Disorders</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Empathetic evaluation and structured treatment for persistent sadness, low energy, bipolar disorder, and mood swings.</p>
+        </div>
+
+        <!-- 2. Anxiety -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-wind text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Anxiety, Stress &amp; Panic Disorders</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Calming, evidence-based care for excessive worry, panic attacks, phobias, OCD, and work or family-related stress.</p>
+        </div>
+
+        <!-- 3. Insomnia -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-moon text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Insomnia &amp; Sleep Disorders</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Root-cause assessment and safe sleep hygiene and medical therapies to restore restful, natural sleep cycles.</p>
+        </div>
+
+        <!-- 4. De-Addiction -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="de-addiction">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center mb-4">
+            <i class="fa-solid fa-hand-holding-heart text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Alcohol &amp; Substance De-Addiction</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Structured recovery programs for alcohol, nicotine, and substance dependence using safe, non-addictive therapies and relapse prevention.</p>
+        </div>
+
+        <!-- 5. Schizophrenia -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-head-side-virus text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Schizophrenia &amp; Psychotic Disorders</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Long-term compassionate management, medication optimization, and family guidance to stabilize symptoms and improve daily life.</p>
+        </div>
+
+        <!-- 6. Dementia -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-brain text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Dementia &amp; Memory Care</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Supportive neuropsychiatric evaluation for age-related memory decline, confusion, and behavioral changes in older adults.</p>
+        </div>
+
+        <!-- 7. Sexual Health -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="sexual-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center mb-4">
+            <i class="fa-solid fa-heart-pulse text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Sexual Health &amp; Relationship Counselling</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Discreet, scientific treatment for sexual dysfunction, arousal disorders, Dhat syndrome, and marital or relationship concerns.</p>
+        </div>
+
+        <!-- 8. ADHD -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-bullseye text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">ADHD &amp; Concentration Difficulties</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Focused assessments and behavioral/medical strategies for attention deficit, restlessness, and academic or workplace focus issues.</p>
+        </div>
+
+        <!-- 9. Anger & Irritability -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-spa text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Anger, Irritability &amp; Emotional Regulation</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Practical coping tools and therapy to manage frequent irritability, emotional outbursts, and interpersonal stress calmly.</p>
+        </div>
+
+        <!-- 10. Epileptic Seizures -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-notes-medical text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Epileptic Seizures &amp; Neuropsychiatric Care</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Integrated management addressing seizure disorders alongside associated mood, anxiety, or behavioral symptoms.</p>
+        </div>
+
+        <!-- 11. Suicide Prevention -->
+        <div class="service-card bg-white rounded-2xl p-6 shadow-card border border-slate-100 hover:shadow-hover hover:-translate-y-1 transition-all duration-300" data-category="mental-health">
+          <div class="w-12 h-12 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center mb-4">
+            <i class="fa-solid fa-life-ring text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Suicide Prevention &amp; Crisis Counselling</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Immediate, compassionate psychiatric intervention and family safety planning during times of severe emotional distress.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. WHY CHOOSE DR. ARJIT GAURAV ==================== -->
+  <section class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-sage-mint">Our Approach</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-slateTeal">Why Choose Dr. Arjit Gaurav</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+        <div class="reveal bg-warmBg rounded-2xl p-6 border border-slate-100 text-center hover:shadow-card transition-shadow">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-ear-listen text-2xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-charcoal mb-2">Patient &amp; Empathetic Listening</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Every patient is heard without rush, ensuring accurate understanding and comfort.</p>
+        </div>
+
+        <div class="reveal bg-warmBg rounded-2xl p-6 border border-slate-100 text-center hover:shadow-card transition-shadow">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-lock text-2xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-charcoal mb-2">Confidential &amp; Judgment-Free</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">A safe, respectful space where your privacy and dignity are always protected.</p>
+        </div>
+
+        <div class="reveal bg-warmBg rounded-2xl p-6 border border-slate-100 text-center hover:shadow-card transition-shadow">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-stethoscope text-2xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-charcoal mb-2">Holistic, Evidence-Based Care</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Modern psychiatric science combined with practical lifestyle and counselling support.</p>
+        </div>
+
+        <div class="reveal bg-warmBg rounded-2xl p-6 border border-slate-100 text-center hover:shadow-card transition-shadow">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-sage-soft text-slateTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-map-location-dot text-2xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-base text-charcoal mb-2">Convenient Central Location</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Easily accessible at PP Tower, Medical College Road, in the heart of Jhansi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. PATIENT TESTIMONIALS SECTION ==================== -->
+  <section id="reviews" class="py-16 sm:py-24 bg-slateTeal text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-sage-soft/80">Patient Feedback</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl">Trusted by Patients &amp; Families</h2>
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm font-medium mt-2">
+          <span class="text-amber-400">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </span>
+          <span>4.8 Average Patient Rating</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+        <!-- Review 1 -->
+        <div class="reveal bg-white text-charcoal rounded-2xl p-6 sm:p-7 shadow-soft">
+          <div class="text-amber-400 text-sm mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed italic">
+            "Dr. Arjit Gaurav is extremely polite and a very patient listener. He explains the condition clearly in Hindi and never rushes the consultation. My anxiety and sleep have improved tremendously."
+          </p>
+          <div class="flex items-center gap-3 mt-5 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-sage-soft text-slateTeal font-bold text-sm flex items-center justify-center">RS</div>
+            <div>
+              <div class="text-sm font-bold text-charcoal">R. Sharma</div>
+              <div class="text-xs text-slate-400">Verified Patient • Jhansi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="reveal bg-white text-charcoal rounded-2xl p-6 sm:p-7 shadow-soft">
+          <div class="text-amber-400 text-sm mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed italic">
+            "Very humble and kind doctor. We consulted him for de-addiction support for a family member. His calm guidance and safe medicines helped our family regain peace of mind."
+          </p>
+          <div class="flex items-center gap-3 mt-5 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-sage-soft text-slateTeal font-bold text-sm flex items-center justify-center">AV</div>
+            <div>
+              <div class="text-sm font-bold text-charcoal">A. Verma</div>
+              <div class="text-xs text-slate-400">Verified Patient Family • Jhansi</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="reveal bg-white text-charcoal rounded-2xl p-6 sm:p-7 shadow-soft">
+          <div class="text-amber-400 text-sm mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed italic">
+            "Best psychiatrist in Jhansi. The clinic environment is peaceful and completely confidential. Dr. Gaurav's evidence-based approach made a huge difference in my recovery from depression."
+          </p>
+          <div class="flex items-center gap-3 mt-5 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-sage-soft text-slateTeal font-bold text-sm flex items-center justify-center">PK</div>
+            <div>
+              <div class="text-sm font-bold text-charcoal">P. Kushwaha</div>
+              <div class="text-xs text-slate-400">Verified Patient • Jhansi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. INTERACTIVE FAQ ACCORDION ==================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-warmBg">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center space-y-3 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-sage-mint">Common Questions</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-slateTeal">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="mt-10 space-y-3.5 reveal" id="faqAccordion">
+        <!-- FAQ 1 -->
+        <div class="accordion-item bg-white rounded-2xl border border-slate-200/80 shadow-card overflow-hidden">
+          <button class="accordion-btn w-full flex items-center justify-between text-left px-6 py-4.5 py-4 font-display font-semibold text-charcoal hover:text-slateTeal transition-colors">
+            <span>How do I book an appointment?</span>
+            <i class="accordion-icon fa-solid fa-chevron-down text-sage-mint text-sm transition-transform duration-300 shrink-0 ml-4"></i>
+          </button>
+          <div class="accordion-content px-6 text-sm text-slate-600 leading-relaxed">
+            <div class="pb-5 pt-1 border-t border-slate-100">
+              You can request an appointment directly through the booking form below on this page, call us at <strong>+91 78392 34562</strong> or <strong>+91 94578 89391</strong>, or send a message on WhatsApp to confirm your preferred time slot.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item bg-white rounded-2xl border border-slate-200/80 shadow-card overflow-hidden">
+          <button class="accordion-btn w-full flex items-center justify-between text-left px-6 py-4 font-display font-semibold text-charcoal hover:text-slateTeal transition-colors">
+            <span>What are the clinic timings and consultation fees?</span>
+            <i class="accordion-icon fa-solid fa-chevron-down text-sage-mint text-sm transition-transform duration-300 shrink-0 ml-4"></i>
+          </button>
+          <div class="accordion-content px-6 text-sm text-slate-600 leading-relaxed">
+            <div class="pb-5 pt-1 border-t border-slate-100">
+              The clinic is open from <strong>Monday to Saturday, 10:00 AM – 6:00 PM</strong> (Closed on Sundays). The standard in-person consultation fee is <strong>₹400</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item bg-white rounded-2xl border border-slate-200/80 shadow-card overflow-hidden">
+          <button class="accordion-btn w-full flex items-center justify-between text-left px-6 py-4 font-display font-semibold text-charcoal hover:text-slateTeal transition-colors">
+            <span>Is my consultation kept confidential?</span>
+            <i class="accordion-icon fa-solid fa-chevron-down text-sage-mint text-sm transition-transform duration-300 shrink-0 ml-4"></i>
+          </button>
+          <div class="accordion-content px-6 text-sm text-slate-600 leading-relaxed">
+            <div class="pb-5 pt-1 border-t border-slate-100">
+              Yes, absolutely. All consultations, medical history, and personal discussions with Dr. Arjit Gaurav are strictly confidential and conducted in a private, judgment-free environment.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item bg-white rounded-2xl border border-slate-200/80 shadow-card overflow-hidden">
+          <button class="accordion-btn w-full flex items-center justify-between text-left px-6 py-4 font-display font-semibold text-charcoal hover:text-slateTeal transition-colors">
+            <span>Do you offer de-addiction counselling?</span>
+            <i class="accordion-icon fa-solid fa-chevron-down text-sage-mint text-sm transition-transform duration-300 shrink-0 ml-4"></i>
+          </button>
+          <div class="accordion-content px-6 text-sm text-slate-600 leading-relaxed">
+            <div class="pb-5 pt-1 border-t border-slate-100">
+              Yes. We provide specialized de-addiction care for alcohol, nicotine, and other substances, focusing on safe non-addictive medications, craving management, family counselling, and relapse prevention.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item bg-white rounded-2xl border border-slate-200/80 shadow-card overflow-hidden">
+          <button class="accordion-btn w-full flex items-center justify-between text-left px-6 py-4 font-display font-semibold text-charcoal hover:text-slateTeal transition-colors">
+            <span>Are consultations available in Hindi and English?</span>
+            <i class="accordion-icon fa-solid fa-chevron-down text-sage-mint text-sm transition-transform duration-300 shrink-0 ml-4"></i>
+          </button>
+          <div class="accordion-content px-6 text-sm text-slate-600 leading-relaxed">
+            <div class="pb-5 pt-1 border-t border-slate-100">
+              Yes, Dr. Arjit Gaurav communicates fluently in both <strong>Hindi and English</strong>, ensuring you can express your concerns comfortably in the language you prefer.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. APPOINTMENT BOOKING & CONTACT SECTION ==================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto space-y-3 mb-12 reveal">
+        <p class="text-xs font-bold uppercase tracking-widest text-sage-mint">Get in Touch</p>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-slateTeal">Book an Appointment</h2>
+        <p class="text-slate-600 text-sm sm:text-base">
+          Take the first step toward better mental health. Fill out the form or reach out to our clinic directly.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- Left Column: Clinic Contact Info -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div class="bg-warmBg rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-card space-y-6">
+            <h3 class="font-display font-bold text-xl text-slateTeal">Clinic Information</h3>
+
+            <!-- Address -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot text-lg"></i>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Clinic Address</h4>
+                <p class="text-sm text-charcoal leading-relaxed mt-1">
+                  1st Floor, PP Tower, Next to Axis Bank,<br>
+                  Near Trends Mall &amp; Medical College Road,<br>
+                  Jhansi, Uttar Pradesh – 284001
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone Numbers -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-phone text-lg"></i>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Phone Numbers</h4>
+                <div class="text-sm font-medium text-charcoal mt-1 space-y-1">
+                  <a href="tel:+917839234562" class="block hover:text-slateTeal transition-colors">+91 78392 34562</a>
+                  <a href="tel:+919457889391" class="block hover:text-slateTeal transition-colors">+91 94578 89391</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-envelope text-lg"></i>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Email</h4>
+                <a href="mailto:1804arjit@gmail.com" class="text-sm font-medium text-charcoal hover:text-slateTeal transition-colors mt-1 inline-block">
+                  1804arjit@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Clinic Hours -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-sage-soft text-sage-mint flex items-center justify-center shrink-0">
+                <i class="fa-regular fa-clock text-lg"></i>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Clinic Hours</h4>
+                <p class="text-sm text-charcoal mt-1">Mon–Sat: 10:00 AM – 6:00 PM</p>
+                <p class="text-xs text-rose-500 font-semibold mt-0.5">Sunday: Closed</p>
+              </div>
+            </div>
+
+            <!-- WhatsApp Button -->
+            <div class="pt-2">
+              <a href="https://wa.me/917839234562" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FB858] text-white font-semibold py-3.5 rounded-xl shadow-sm transition-all">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Google Map Card -->
+          <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-card space-y-4">
+            <div class="flex items-center justify-between px-1">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-sage-soft text-slateTeal flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-sm text-slateTeal">Find Us on the Map</h4>
+                  <p class="text-[11px] text-slate-500">Jhansi, Uttar Pradesh, India</p>
+                </div>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=PP+Tower+Medical+College+Road+Jhansi+Uttar+Pradesh+India"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-xs font-semibold text-sage-dark hover:text-slateTeal bg-sage-soft hover:bg-sage-mint/20 px-3 py-2 rounded-xl transition-colors shrink-0">
+                <i class="fa-solid fa-diamond-turn-right"></i>
+                <span>Get Directions</span>
+              </a>
+            </div>
+
+            <!-- Responsive Rounded Map Container -->
+            <div class="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-slate-200/80 bg-warmBg shadow-inner">
+              <iframe
+                title="Clinic Location - Dr. Arjit Gaurav, Jhansi, Uttar Pradesh"
+                src="https://maps.google.com/maps?q=Jhansi,%20Uttar%20Pradesh,%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Appointment Request Form -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-soft">
+            <h3 class="font-display font-bold text-xl text-slateTeal mb-1">Request a Consultation</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mb-6">Your information is kept completely private and confidential.</p>
+
+            <form id="appointmentForm" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Full Name -->
+                <div>
+                  <label for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all" />
+                </div>
+
+                <!-- Phone Number -->
+                <div>
+                  <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <!-- Preferred Date -->
+                <div>
+                  <label for="date" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Preferred Date *</label>
+                  <input type="date" id="date" name="date" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all" />
+                </div>
+
+                <!-- Preferred Time Slot -->
+                <div>
+                  <label for="timeSlot" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Preferred Time *</label>
+                  <select id="timeSlot" name="timeSlot" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all">
+                    <option value="">Select slot</option>
+                    <option value="10:00 AM – 12:00 PM">10:00 AM – 12:00 PM</option>
+                    <option value="12:00 PM – 02:00 PM">12:00 PM – 02:00 PM</option>
+                    <option value="02:00 PM – 04:00 PM">02:00 PM – 04:00 PM</option>
+                    <option value="04:00 PM – 06:00 PM">04:00 PM – 06:00 PM</option>
+                  </select>
+                </div>
+
+                <!-- Consultation Type -->
+                <div>
+                  <label for="consultType" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Consultation Type *</label>
+                  <select id="consultType" name="consultType" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all">
+                    <option value="In-Person">In-Person (₹400)</option>
+                    <option value="Follow-Up">Follow-Up</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Brief Reason for Visit -->
+              <div>
+                <label for="reason" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Brief Reason for Visit (Optional)</label>
+                <textarea id="reason" name="reason" rows="3" placeholder="e.g., Stress, sleep difficulty, de-addiction consultation..."
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-warmBg text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-mint focus:bg-white transition-all resize-none"></textarea>
+              </div>
+
+              <!-- Inline Error Box -->
+              <div id="formError" class="hidden rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs sm:text-sm px-4 py-3"></div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="w-full bg-slateTeal hover:bg-slateTeal-light text-white font-semibold py-3.5 rounded-xl shadow-soft hover:shadow-hover transition-all flex items-center justify-center gap-2">
+                <i class="fa-regular fa-paper-plane"></i>
+                Submit Appointment Request
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="bg-slateTeal-dark text-slate-300 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/10">
+        <div class="md:col-span-5 space-y-3">
+          <div class="font-serif font-bold text-xl text-white">Dr. Arjit Gaurav</div>
+          <p class="text-xs text-sage-soft/80 font-medium">M.B.B.S., DPM (Psychiatry) — Neuropsychiatrist, De-Addiction Specialist &amp; Sexologist</p>
+          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+            1st Floor, PP Tower, Next to Axis Bank, Near Trends Mall &amp; Medical College Road, Jhansi, UP – 284001.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About the Doctor</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Medical Disclaimer</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            The information on this website is for educational purposes only and does not replace professional medical advice. <strong class="text-slate-200">In case of an acute mental health emergency, please visit the nearest hospital emergency department immediately.</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-slate-400">
+        © 2026 Dr. Arjit Gaurav Clinic, Jhansi. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CONFIRMATION MODAL ==================== -->
+  <div id="confirmationModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="modal-pop bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center space-y-4">
+      <div class="w-16 h-16 mx-auto rounded-full bg-sage-soft text-sage-mint flex items-center justify-center">
+        <i class="fa-solid fa-check text-2xl"></i>
+      </div>
+      <h3 class="font-display font-bold text-2xl text-slateTeal">Request Received!</h3>
+      <p id="modalMessage" class="text-sm text-slate-600 leading-relaxed"></p>
+      <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center">
+        <button id="closeModalBtn" class="px-6 py-2.5 rounded-xl bg-slateTeal hover:bg-slateTeal-light text-white text-sm font-semibold transition-colors">
+          Done
+        </button>
+        <a href="https://wa.me/917839234562" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-sage-soft hover:bg-sage-mint text-slateTeal hover:text-white text-sm font-semibold transition-colors inline-flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp"></i> Confirm on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = mobileMenuBtn.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-xmark');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          const icon = mobileMenuBtn.querySelector('i');
+          icon.classList.add('fa-bars');
+          icon.classList.remove('fa-xmark');
+        });
+      });
+
+      // 2. Sticky Navbar Shadow on Scroll
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+          navbar.classList.add('shadow-soft');
+        } else {
+          navbar.classList.remove('shadow-soft');
+        }
+      });
+
+      // 3. Scroll-Reveal Animation using IntersectionObserver
+      const reveals = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      reveals.forEach(el => revealObserver.observe(el));
+
+      // 4. Services Category Filter Tabs
+      const serviceTabs = document.querySelectorAll('.service-tab');
+      const serviceCards = document.querySelectorAll('.service-card');
+
+      serviceTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          serviceTabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+
+          const filter = tab.getAttribute('data-filter');
+          serviceCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 5. FAQ Accordion
+      const accordionItems = document.querySelectorAll('.accordion-item');
+      accordionItems.forEach(item => {
+        const btn = item.querySelector('.accordion-btn');
+        btn.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          // Close other items for a clean accordion experience
+          accordionItems.forEach(other => other.classList.remove('open'));
+          if (!isOpen) {
+            item.classList.add('open');
+          }
+        });
+      });
+
+      // 6. Set Minimum Date on Appointment Date Picker to Today
+      const dateInput = document.getElementById('date');
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', today);
+
+      // 7. Appointment Form Validation & Confirmation Modal
+      const form = document.getElementById('appointmentForm');
+      const formError = document.getElementById('formError');
+      const modal = document.getElementById('confirmationModal');
+      const modalMessage = document.getElementById('modalMessage');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formError.classList.add('hidden');
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const date = document.getElementById('date').value;
+        const timeSlot = document.getElementById('timeSlot').value;
+        const consultType = document.getElementById('consultType').value;
+
+        if (!fullName || !phone || !date || !timeSlot) {
+          formError.textContent = 'Please fill in your name, phone number, preferred date, and time slot.';
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        const digitsOnly = phone.replace(/\D/g, '');
+        if (digitsOnly.length < 10) {
+          formError.textContent = 'Please enter a valid 10-digit phone number.';
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        // Show clean confirmation modal
+        modalMessage.innerHTML = `Thank you, <strong>${fullName}</strong>. Your <strong>${consultType}</strong> appointment request for <strong>${date}</strong> (<strong>${timeSlot}</strong>) has been received. Our clinic team will call you at <strong>${phone}</strong> to confirm.`;
+        modal.classList.remove('hidden');
+        form.reset();
+      });
+
+      closeModalBtn.addEventListener('click', () => {
+        modal.classList.add('hidden');
+      });
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          modal.classList.add('hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
